@@ -25,5 +25,6 @@ public class DashboardPage {
         driver.findElement(jobMenu).click();
         driver.findElement(jobTitlesOption).click();
     }
+    System.out.println("Automation");
 }
 
